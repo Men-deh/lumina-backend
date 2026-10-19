@@ -1,7 +1,5 @@
 # Node
 node_modules/
-.env
-.env.local
 .env*.local
 
 # TypeScript compiled output
@@ -19,3 +17,8 @@ db/explain/plans/
 
 # Trustlines audit: cached Horizon operations, re-fetched by `npm run audit:trustlines -- fetch`.
 db/audit/.cache/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
